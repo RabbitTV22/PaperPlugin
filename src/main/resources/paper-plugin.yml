@@ -1,0 +1,4 @@
+name: RabbitPlugin
+version: '1.0.0'
+main: me.rabbittv.rabbitPlugin.RabbitPlugin
+api-version: '1.21'
